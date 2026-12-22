@@ -2,11 +2,13 @@
 
 **Choose the right AI ideas and get them from pilot to production.**
 
-**[Try the live demo](https://harshita-ht.github.io/ai-opportunity-navigator/)**
+**[Try the live demo]([https://harshita-ht.github.io/ai-opportunity-navigator](https://github.com/harshita-ht/ai-opportunity-navigator/blob/main/index.html)/)**
 
 ## Watch the 73-second walkthrough
 
-<!-- VIDEO: on GitHub, edit this file, delete this line and drag demo-video/ai-idea-to-scale-demo-github.mp4 here. -->
+<!-- VIDEO: on GitHub, edit this file, delete this line and drag demo-video/ai-idea-to-scale-demo-github.mp4 here. -->.  
+
+https://github.com/user-attachments/assets/f2db5b13-4895-49b3-a54d-2c2781242a86
 
 ## The problem
 
