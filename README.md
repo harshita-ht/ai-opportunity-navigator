@@ -6,7 +6,7 @@
 
 ## Watch the 73-second walkthrough
 
-<!-- VIDEO: on GitHub, edit this file, delete this line and drag demo-video/ai-idea-to-scale-demo-github.mp4 here. -->.  
+<!-- VIDEO: on GitHub, edit this file, delete this line and drag demo-video/ai-idea-to-scale-demo-github.mp4 here. -->  
 
 https://github.com/user-attachments/assets/f2db5b13-4895-49b3-a54d-2c2781242a86
 
