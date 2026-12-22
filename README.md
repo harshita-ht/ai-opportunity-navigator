@@ -2,7 +2,7 @@
 
 **Choose the right AI ideas and get them from pilot to production.**
 
-**[Try the live demo]([https://harshita-ht.github.io/ai-opportunity-navigator]**
+**[Try the live demo](https://harshita-ht.github.io/ai-opportunity-navigator/)**
 
 ## Watch the 73-second walkthrough
 
